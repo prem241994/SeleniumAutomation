@@ -1,0 +1,7 @@
+homepage:
+  title: "Google"
+  url: "https://www.google.com"
+search:
+  query: "laptops under 10k"
+  expectedTitle: "laptops under 10k"
+
